@@ -1,0 +1,15 @@
+# Alpha Generis | Research & Evaluation
+
+> Nairobi-based research and evaluation firm. Applied research, baseline studies and programme evaluations that show who a programme is reaching, what stands in their way and where a change could make the most difference.
+
+## Services
+- [Services overview](services.html): feasibility studies, GIS mapping and spatial analysis, service-user research, stakeholder interviews, institutional histories, baseline studies, process evaluations, endline and outcome evaluations, learning reviews.
+- [Approach](approach.html): how an assignment runs, methods toolkit, reporting standards, ethics and data protection.
+
+## Case studies
+- [Huduma Kenya accessibility baseline](huduma-baseline.html)
+- [Digital self-service kiosk feasibility study, with AMBAND Ltd](kiosk-feasibility.html)
+- [Kenya Society for the Blind: 70-year institutional history](ksb-history.html)
+
+## Contact
+- [Contact](contact.html): info@alphageneris.com
